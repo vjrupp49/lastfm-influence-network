@@ -20,7 +20,7 @@ suppressPackageStartupMessages({
 set.seed(20260816)  # reproducible permutation tests
 
 # ---- Named constants (tune here) -----------------------------------------
-USERNAMES <- c("listener_a", "listener_b", "listener_c", "listener_d", "listener_e")
+USERNAMES <- strsplit(Sys.getenv("LASTFM_USERNAMES", "listener_a,listener_b,listener_c,listener_d,listener_e"), ",")[[1]]  # set LASTFM_USERNAMES to your own accounts
 DATA_DIR    <- "data"
 RESULTS_DIR <- "results"
 if (!dir.exists(RESULTS_DIR)) dir.create(RESULTS_DIR, recursive = TRUE)

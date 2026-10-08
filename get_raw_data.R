@@ -17,7 +17,7 @@ suppressPackageStartupMessages({
 })
 
 # ---- Config ------------------------------------------------------------
-USERNAMES <- c("listener_a", "listener_b", "listener_c", "listener_d", "listener_e")
+USERNAMES <- strsplit(Sys.getenv("LASTFM_USERNAMES", "listener_a,listener_b,listener_c,listener_d,listener_e"), ",")[[1]]  # set LASTFM_USERNAMES to your own accounts
 API_KEY   <- Sys.getenv("LASTFM_API_KEY")
 USER_AGENT_STRING <- "R-influence-network/1.0 (personal analysis)"
 

@@ -1,0 +1,12 @@
+# secrets and local state
+.Renviron
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+rsconnect/
+
+# personal listening data and scored results (never commit)
+data/
+results/
+*.rds

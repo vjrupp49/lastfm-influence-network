@@ -11,7 +11,7 @@ suppressPackageStartupMessages({
   library(dplyr); library(tibble); library(purrr); library(lubridate)
 })
 
-USERNAMES <- c("listener_a", "listener_b", "listener_c", "listener_d", "listener_e")
+USERNAMES <- strsplit(Sys.getenv("LASTFM_USERNAMES", "listener_a,listener_b,listener_c,listener_d,listener_e"), ",")[[1]]  # set LASTFM_USERNAMES to your own accounts
 DATA_DIR  <- "data"
 
 SHARED_ARTIST_MIN_PEOPLE <- 3   # "at least 3 of 5" bar from the build plan

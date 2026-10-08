@@ -53,8 +53,14 @@ Rscript influence_analysis.R    # scoring, classification, statistical validatio
 Rscript -e "shiny::runApp('influence_shiny_app.R')"
 ```
 
-Edit the `USERNAMES` vector at the top of `get_raw_data.R` / `influence_analysis.R` to the accounts you want to compare.
+Set the `LASTFM_USERNAMES` environment variable (comma-separated Last.fm accounts) and `LASTFM_API_KEY` before running. The scripts default to placeholder names so nothing personal ships with the repo.
+
+## Data and privacy
+
+The live demo is anonymized: people appear as **Listener A–C**. Real usernames, raw scrobble histories and the scored `results/` files are not in this repo (`data/` and `results/` are git-ignored). Everything is computed from friends' own Last.fm histories, shared with their knowledge, pulled through the public Last.fm API.
 
 ## Stack
 
 R · Last.fm API · dplyr/tidyr · permutation testing + Benjamini-Hochberg FDR · Shiny · plotly
+
+Built by Vincent Rupp.
