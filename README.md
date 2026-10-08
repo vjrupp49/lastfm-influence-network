@@ -39,7 +39,6 @@ All tunable thresholds (discovery burst size, spread window, permutation iterati
 
 `phase0_diagnostics.R` is a throwaway diagnostic pass — checks the overlap window across accounts and flags any listening gaps that could fake a discovery signal — not part of the shipped pipeline.
 
-`influence_network_build_plan.md` is the original phased build plan this was implemented against, kept here as a record of the methodology decisions (why these thresholds, what got revisited after the Phase 0 diagnostic, etc.).
 
 ## Running it yourself
 
