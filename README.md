@@ -63,3 +63,7 @@ The live demo is anonymized: people appear as **Listener A–C**. Real usernames
 R · Last.fm API · dplyr/tidyr · permutation testing + Benjamini-Hochberg FDR · Shiny · plotly
 
 Built by Vincent Rupp.
+
+---
+
+Built by Vincent Rupp. Released under the MIT License; see `LICENSE`.
